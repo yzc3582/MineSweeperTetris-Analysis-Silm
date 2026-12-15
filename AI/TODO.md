@@ -27,7 +27,7 @@
 - [x] 生成并推送 `MineSweeperTetris-Analysis-Silm`（无上游历史，树与主仓库一致）
 - [x] 编写并测试 `AI/sync_upstream.py`（`--dry-run` + 受控同步验证；考虑将命中半清理规则的变更映射到 `.trash/`）
 - [x] 测试记录与自动化建议写入 `AI/README.md`
-- [ ] 最终核验并更新本 TODO
+- [x] 最终核验并更新本 TODO
 
 ## 阶段 D：清理完成后的可选后续
 - [ ] 评估第三仓库 Extra-Assets（示例视频、Steam 图片等美术素材，从清理前仓库状态/上游历史扒出）
@@ -45,3 +45,4 @@
 - 2026-12-15：复核 `display.pp` / `disp.dll`：确认 `display.pp` 为原作者 2014~2017 年的 Pascal Display 运行时单元源码（文件头标注 Copyright 2014、更新 2017-12-07），`disp.dll` 为其旧编译产物；按保守原则保留并更新 README/分类说明。
 - 2026-12-15：创建并推送副仓库 `MineSweeperTetris-Analysis-Silm` 的无父初始提交（仅 1 个干净初始提交，不含上游历史）。
 - 2026-12-15：编写 `AI/sync_upstream.py`、`AI/sync_state.json`、`AI/README.md`、`AI/.gitignore`；受控合成上游/目标测试通过（dry-run、逐 commit 同步、普通/二进制/重命名、全清理丢弃、半清理映射 `.trash/`、冲突回滚、`--allow-trash-overwrite`、幂等、`.gitignore` 不一致警告、HTTPS 拒绝）。
+- 2026-12-15：真实上游 `--dry-run` 验证通过（输出“已是最新”，上游 HEAD `bb59da4a84`）；副仓库 Silm 已同步最终 AI 文件与文档并推送，最终树与主仓库一致，仅含少量本仓库提交、无上游历史；完成最终验收核验。
