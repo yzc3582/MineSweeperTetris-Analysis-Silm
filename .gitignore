@@ -32,6 +32,8 @@ MineSweeperRush_debug_64.exe
 /icon.aps
 /icon_vs.aps
 /test/
+/mingw32
+/mingw64
 
 # 半清理
 /video/

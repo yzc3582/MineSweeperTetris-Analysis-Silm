@@ -47,6 +47,7 @@ BUILTIN_FULL_CLEAN = (
     "/Pngyu/", "/minizip/include/", "/minizip/lib/", "/.vs/", "/Temp/",
     "/icon_.rc", "/icon32.res", "/icon64.res", "/block.res", "/icon.aps",
     "/icon_vs.aps", "/test/",
+    "/mingw32","/mingw64",
 )
 BUILTIN_HALF_CLEAN = ("/video/", "/bugtest*/")
 
