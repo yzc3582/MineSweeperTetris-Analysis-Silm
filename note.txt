@@ -1,0 +1,201 @@
+-icon
+-keyboard/function
+-cheat
+-language
+-readme
+-sound
+-music
+
+-cheat (music, icon)
+-去除switch
+-增量刷新
+
+-memory leak?: 不setsize试试
+-windows xp test!
+
+-steam achmnt
+-steam highscore
+-steam overlay
+-本地化/Unicode
+
+-提交bug给steamwork（float int）
+
+-图片：
+-删除文字
+-背景图片透明
+-视频
+-指南
+-传github URL到steam
+
+-本地化
+-Unicode
+
+-检查注释
+-检查printf·	
+-去除window
+-去除steamid
+
+
+-换皮肤
+-变大
+-开始菜单
+-标问号消行
+-竞速模式
+
+-右键拖拽
+-云存档/注册表，保存游戏状态
+-设置菜单（语言，音乐，音效，拖拽，动画，皮肤，文字，倍率）
+-优化帮助（增加基本规则）
+-动画效果
+
+-点击后没有反应Bug
+
+-教程
+-皮肤
+
+-消行动画
+截图按钮反馈
+-笑脸图标
+-字体后绘制（放大减少马赛克）
+-最大化最小化按钮
+
+皮肤+
+音乐+
+语言翻译+
+
+-OK拖拽bug
+-排行榜数字调整
+-新皮肤
+-基础色放入图片
+
+-缓存格子
+-加快检查错误速度
+-显示统计数据
+存档
+
+游戏复盘/录像
+联机模式
+------------------------
+
+
+At present, most of the functions of the game have been completed:
+1. The rules and basic concept
+2. Three standard mode
+3. Customization of gameboard (size, mines in row)
+4. Optimization of operation  (mouse and keyboard)
+5. Help with illustrations
+6. Sound and music
+7. Automatic AI minesweeping (with cheat)
+8. Achievements and Stats
+
+Below is the feature which hasn't been implemented yet and will be finish before relase:
+9. Leadborad of 3 standard mode 
+10. Steam overlay
+11. Language and Localization
+
+Below is the feature or item to be finish after release or in the future:
+12. Operations, logic and bug fixes
+13. Achievements adjust
+14. Add some music or sound in the future
+15. Optimize rendering and game display refresh algorithms,  reduce CPU usage
+16. Eliminate potential memory leaks, especially when switching game mode
+17. Test the game in different OS and environment, increase application compatibility
+
+------------------------
+
+注册表：
+helpb	显示帮助
+md	拖拽模式
+soundb	音效
+musicb	音乐
+
+
+
+mode	模式	mode, mode_
+bd	盘面 	flag, qstn, mine, blck, mask, numb
+sit	状态	sit, maski, maskj, line, level
+pauseb	暂停	pausetime
+
+------------------------
+
+菜单
+
+初级
+中级
+高级
+
+debug
+音乐
+声音
+
+教程？
+关于！(虫子ax_pokl）
+
+新游戏
+暂停
+
+上下左右
+page上下
++-雷数
+
+8	+line
+9	-line
+0	+UP
+空	solve1
+S	solve2
+D	solve1
+F	solveb
+
+
+
+
+---------------------------------
+
+教程
+
+未挖	左键	挖开（成功）旗帜（失败）
+问号	左键	挖开（成功）旗帜（失败）
+旗帜	左键	旗帜
+
+未挖	右键	问号
+问号	右键	未挖
+旗帜	右键	旗帜
+
+数字	右键	未挖+问号+旗帜
+未挖	旗帜
+问号	旗帜
+旗帜	旗帜
+
+数字	右键	问号+旗帜
+未挖	挖开（成功）旗帜（失败）
+问号	未挖（成功）未挖（失败）
+旗帜	旗帜
+
+右键：
+未挖+问号+旗帜
+问号+旗帜
+问号+旗帜
+未挖+问号+旗帜
+
+
+旗帜=雷	消去
+未挖+问号+旗帜=雷	消去
+
+失败	+2行  （1左键挖开雷变旗帜，上面+2行）
+xxx	xxxx	自动增加，1+等级/5块每秒：0级1块，5级2块，10级3块
+
+消1行，+1分
+少于4行，+4分，+4行
+分数=等级*等级（左右列表）
+
+菜单帮助
+
+
+左键123开始：
+12，12+8，2
+16，16+8，3
+32，24+8，6
+右键123高分榜
+
+
+

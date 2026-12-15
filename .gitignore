@@ -1,0 +1,38 @@
+# 本地构建中间产物（原版 make.bat 生成，可重新生成）
+*.o
+*.s
+*.ii
+*.out
+*.orig
+*args*
+main.res
+MineSweeperRush_32.exe
+MineSweeperRush_64.exe
+MineSweeperRush_debug_32.exe
+MineSweeperRush_debug_64.exe
+
+# 全清理（文件夹内已无残留）
+/storeimage/
+/sdk/
+/steam/
+/steam_api.dll
+/steam_api.lib
+/steam_api64.dll
+/steam_api64.lib
+/minizip/release32/steam_api.dll
+/Pngyu/
+/minizip/include/
+/minizip/lib/
+/.vs/
+/Temp/
+/icon_.rc
+/icon32.res
+/icon64.res
+/block.res
+/icon.aps
+/icon_vs.aps
+/test/
+
+# 半清理
+/video/
+/bugtest*/

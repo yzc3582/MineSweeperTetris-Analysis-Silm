@@ -1,0 +1,45 @@
+# 清理工作 TODO
+
+> 动态更新本文件以记录各阶段完成度。
+
+## 阶段 A：准备
+- [x] 克隆并检查内层仓库（主仓库已由用户克隆，334 commits，origin/upstream 均为 SSH）
+- [x] 创建初始 `README.md`（必须在首次删除前）
+- [x] 创建内层根目录 `.gitignore`（内层不放 `AGENTS.md`，其仅保留在外层）
+- [x] 创建 `AI/` 分类清单（`AI/classification.md`）
+- [x] 提交并推送到主分支 `main`
+
+## 阶段 B1：完整清理（全部分支使用 `clean/<类别>`）
+- [x] C1 `clean/video`：清理演示视频文件（保留 3 个 `.bat` 脚本待半清理）
+- [x] C2 `clean/storeimage`：清理仓库商店宣传图片等媒体资产（114 files）
+- [x] C3 `clean/steamworks-valve`：清理 `sdk/`、`steam/`、`steam_api*.{lib,dll}` 及嵌套 Valve DLL（569 files）
+- [x] C4 `clean/thirdparty-tools`：清理 `Pngyu/`、`minizip/include/`、`minizip/lib/`（45 files）
+- [x] C5 `clean/build-intermediates`：清理 `.vs/`、`Temp/`、`icon_.rc`、`icon32.res`、`icon64.res`、`block.res`、`icon.aps`、`icon_vs.aps`（96 files）
+- [x] C6 `clean/test-output`：清理 `test/`（116 files）
+
+## 阶段 B2：半清理（全部完整清理完成后）
+- [x] H1 `clean/half/video`：将 3 个视频处理脚本移入 `.trash/video/...`，删除空的 `video/` 目录
+- [x] H2 `clean/half/bugtest`：将 `bugtest/`、`bugtest2/`…`bugtest6/` 按原结构移入 `.trash/`，删除原目录
+- [x] 创建并维护 `/.trash/README.md`（类似根目录 README，解释半清理含义并列出保留文件的原路径/用途）
+- [ ] 校验所有原作者脚本（`make.bat`、`format.bat`、`steam*.bat` 等）仍存在
+
+## 阶段 C：副仓库、同步脚本与说明
+- [ ] 生成并推送 `MineSweeperTetris-Analysis-Silm`（无上游历史，树与主仓库一致）
+- [ ] 编写并测试 `AI/sync_upstream.py`（`--dry-run` + 受控同步验证；考虑将命中半清理规则的变更映射到 `.trash/`）
+- [ ] 测试记录与自动化建议写入 `AI/`
+- [ ] 最终核验并更新本 TODO
+
+## 阶段 D：清理完成后的可选后续
+- [ ] 评估第三仓库 Extra-Assets（示例视频、Steam 图片等美术素材，从清理前仓库状态/上游历史扒出）
+
+## 状态日志
+- 2026-12-14：完成分类调查，创建 `AI/classification.md` 与本 TODO。
+- 2026-12-15：完成 C1 `clean/video`（11 个视频文件），分支已推送并合并。
+- 2026-12-15：完成 C2 `clean/storeimage`（114 个商店/宣传图片文件），分支已推送并合并。
+- 2026-12-15：完成 C3 `clean/steamworks-valve`（569 个 Valve/Steamworks 外部文件），分支已推送并合并。
+- 2026-12-15：完成 C4 `clean/thirdparty-tools`（45 个第三方工具/库文件），分支已推送并合并。
+- 2026-12-15：完成 C5 `clean/build-intermediates`（96 个构建中间产物/缓存文件），分支已推送并合并。
+- 2026-12-15：完成 C6 `clean/test-output`（116 个自动生成的运行测试拷贝文件），分支已推送并合并。
+- 2026-12-15：完成 H1 `clean/half/video`（3 个视频处理脚本移入 `.trash/video/`，创建 `/.trash/README.md`），分支已推送并合并。
+- 2026-12-15：完成 H2 `clean/half/bugtest`（6 个目录、15 个 BUG 测试文件移入 `.trash/bugtest*/`，更新 `/.trash/README.md`），分支已推送并合并。
+- 2026-12-15：复核 `display.pp` / `disp.dll`：确认 `display.pp` 为原作者 2014~2017 年的 Pascal Display 运行时单元源码（文件头标注 Copyright 2014、更新 2017-12-07），`disp.dll` 为其旧编译产物；按保守原则保留并更新 README/分类说明。

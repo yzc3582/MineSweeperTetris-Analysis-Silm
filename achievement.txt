@@ -1,0 +1,20 @@
+普通
+打开游戏
+玩所有模式（3种）
+自定义模式
+暂停游戏（眼瞎）
+
+常规（123级别）
+第一次死亡
+死亡达到次数
+第一次消4
+消4达到次数
+最高消行
+总消行
+
+隐藏
+发现调试模式（There's a bug in the game)
+任意模式9999行（Reach the celling of lines）
+盘面标记满问号（My mind is full of question）
+只用左键玩死亡（The right mouse button is broken）
+棋盘满后消行（Come back to live）
