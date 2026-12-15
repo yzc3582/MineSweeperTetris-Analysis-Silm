@@ -135,5 +135,5 @@ mingw64\bin\g++ -Wall -static -Os -s -flto=auto -fno-exceptions -fno-strict-alia
 | `.trash/` | 半清理保留区：保存原作者自创但较次要的脚本/测试（保持原相对路径；详见 `.trash/README.md`） |
 | `README.md` | 本说明文件 |
 | `.gitignore` | 记录已清理路径及本地产物的忽略规则 |
-| `AI/` | AI 工作的分类清单、TODO、同步脚本与测试记录 |
+| `AI/` | AI 工作目录，详见 `AI/README.md`：分类清单、TODO、同步脚本、状态文件、测试记录与本地 `.gitignore` |
 

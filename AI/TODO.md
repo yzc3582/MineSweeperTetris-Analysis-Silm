@@ -21,12 +21,12 @@
 - [x] H1 `clean/half/video`：将 3 个视频处理脚本移入 `.trash/video/...`，删除空的 `video/` 目录
 - [x] H2 `clean/half/bugtest`：将 `bugtest/`、`bugtest2/`…`bugtest6/` 按原结构移入 `.trash/`，删除原目录
 - [x] 创建并维护 `/.trash/README.md`（类似根目录 README，解释半清理含义并列出保留文件的原路径/用途）
-- [ ] 校验所有原作者脚本（`make.bat`、`format.bat`、`steam*.bat` 等）仍存在
+- [x] 校验所有原作者脚本（`make.bat`、`format.bat`、`steam*.bat` 等）仍存在
 
 ## 阶段 C：副仓库、同步脚本与说明
-- [ ] 生成并推送 `MineSweeperTetris-Analysis-Silm`（无上游历史，树与主仓库一致）
-- [ ] 编写并测试 `AI/sync_upstream.py`（`--dry-run` + 受控同步验证；考虑将命中半清理规则的变更映射到 `.trash/`）
-- [ ] 测试记录与自动化建议写入 `AI/`
+- [x] 生成并推送 `MineSweeperTetris-Analysis-Silm`（无上游历史，树与主仓库一致）
+- [x] 编写并测试 `AI/sync_upstream.py`（`--dry-run` + 受控同步验证；考虑将命中半清理规则的变更映射到 `.trash/`）
+- [x] 测试记录与自动化建议写入 `AI/README.md`
 - [ ] 最终核验并更新本 TODO
 
 ## 阶段 D：清理完成后的可选后续
@@ -43,3 +43,5 @@
 - 2026-12-15：完成 H1 `clean/half/video`（3 个视频处理脚本移入 `.trash/video/`，创建 `/.trash/README.md`），分支已推送并合并。
 - 2026-12-15：完成 H2 `clean/half/bugtest`（6 个目录、15 个 BUG 测试文件移入 `.trash/bugtest*/`，更新 `/.trash/README.md`），分支已推送并合并。
 - 2026-12-15：复核 `display.pp` / `disp.dll`：确认 `display.pp` 为原作者 2014~2017 年的 Pascal Display 运行时单元源码（文件头标注 Copyright 2014、更新 2017-12-07），`disp.dll` 为其旧编译产物；按保守原则保留并更新 README/分类说明。
+- 2026-12-15：创建并推送副仓库 `MineSweeperTetris-Analysis-Silm` 的无父初始提交（仅 1 个干净初始提交，不含上游历史）。
+- 2026-12-15：编写 `AI/sync_upstream.py`、`AI/sync_state.json`、`AI/README.md`、`AI/.gitignore`；受控合成上游/目标测试通过（dry-run、逐 commit 同步、普通/二进制/重命名、全清理丢弃、半清理映射 `.trash/`、冲突回滚、`--allow-trash-overwrite`、幂等、`.gitignore` 不一致警告、HTTPS 拒绝）。
