@@ -9,7 +9,8 @@
 - 原路径会登记到根目录 `.gitignore` 的 `# 半清理` 段，避免同步上游时重新出现；
 - `.trash/` 本身不被 `.gitignore` 忽略，会随仓库提交，以便保留原作者内容并支持恢复；
 - 上游同步脚本 `AI/sync_upstream.py` 命中半清理规则时会把变更映射到 `.trash/<原路径>`，并在本文件末尾追加“上游同步记录”；
-- 根目录 `README.md` 描述当前仓库状态，本文件说明 `.trash/` 的保留内容及来源。
+- 根目录 `README.md` 描述当前仓库状态，本文件说明 `.trash/` 的保留内容及来源；
+- 已清理的演示视频与 Steam 商店图片等美术素材恢复在额外素材仓库 <https://github.com/yzc3582/MineSweeperTetris-Analysis-Extra-Assets>（来自清理前提交 `bb59da4`），本目录中的 `video/*.bat` 脚本为其配套的原作者处理脚本。
 
 ## 当前保留文件
 

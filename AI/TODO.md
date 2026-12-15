@@ -30,7 +30,7 @@
 - [x] 最终核验并更新本 TODO
 
 ## 阶段 D：清理完成后的可选后续
-- [ ] 评估第三仓库 Extra-Assets（示例视频、Steam 图片等美术素材，从清理前仓库状态/上游历史扒出）
+- [x] 创建第三仓库 `yzc3582/MineSweeperTetris-Analysis-Extra-Assets`（<https://github.com/yzc3582/MineSweeperTetris-Analysis-Extra-Assets>），从清理前提交 `bb59da4a8450542745733694f903f09d1560711a` 恢复 `video/` 11 个媒体文件与 `storeimage/` 114 个商店图片（不含 `.bat` 脚本）
 
 ## 状态日志
 - 2026-12-14：完成分类调查，创建 `AI/classification.md` 与本 TODO。
@@ -46,3 +46,4 @@
 - 2026-12-15：创建并推送副仓库 `MineSweeperTetris-Analysis-Silm` 的无父初始提交（仅 1 个干净初始提交，不含上游历史）。
 - 2026-12-15：编写 `AI/sync_upstream.py`、`AI/sync_state.json`、`AI/README.md`、`AI/.gitignore`；受控合成上游/目标测试通过（dry-run、逐 commit 同步、普通/二进制/重命名、全清理丢弃、半清理映射 `.trash/`、冲突回滚、`--allow-trash-overwrite`、幂等、`.gitignore` 不一致警告、HTTPS 拒绝）。
 - 2026-12-15：真实上游 `--dry-run` 验证通过（输出“已是最新”，上游 HEAD `bb59da4a84`）；副仓库 Silm 已同步最终 AI 文件与文档并推送，最终树与主仓库一致，仅含少量本仓库提交、无上游历史；完成最终验收核验。
+- 2026-12-15：阶段 D 完成：创建并推送第三仓库 `yzc3582/MineSweeperTetris-Analysis-Extra-Assets`，从清理前提交 `bb59da4a8450542745733694f903f09d1560711a` 恢复 `video/` 11 个演示/宣传媒体文件与 `storeimage/` 114 个 Steam 商店图片（共 125 个素材文件，约 300.2 MiB），未包含 `.bat` 脚本（仍保留在主仓库 `.trash/video/`）；主仓库/外层 README 与 AI 记录已补充该仓库链接，并已同步到 Silm。

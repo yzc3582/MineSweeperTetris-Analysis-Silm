@@ -2,6 +2,10 @@
 
 本目录集中保存本次源码清理任务的 AI 记录、同步脚本与测试记录。除仓库根目录的 `README.md` 外，所有新增的 AI 内容都放在 `AI/` 内；`AGENTS.md` 仅保留在外层工作区，不放入内层仓库。
 
+## 相关仓库
+
+- 额外素材仓库 Extra-Assets：<https://github.com/yzc3582/MineSweeperTetris-Analysis-Extra-Assets>。阶段 D 从清理前提交 `bb59da4a8450542745733694f903f09d1560711a` 恢复了 `video/` 的 11 个媒体文件和 `storeimage/` 的 114 个商店图片；视频处理 `.bat` 脚本不在该仓库，仍保存在主仓库 `.trash/video/`。
+
 ## 目录内容
 
 | 文件 | 用途 |

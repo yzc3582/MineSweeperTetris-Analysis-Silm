@@ -8,6 +8,7 @@
 - 主仓库（保留上游历史，便于溯源）：<https://github.com/yzc3582/MineSweeperTetris-Analysis>
 - 外层工作区：<https://github.com/yzc3582/MineSweeperTetris-Analysis-Outer>
 - 瘦身仓库（清除上游历史，便于快速完整克隆）：<https://github.com/yzc3582/MineSweeperTetris-Analysis-Silm>
+- 额外素材仓库（演示视频、Steam 商店图片等，不参与编译；从清理前历史恢复）：<https://github.com/yzc3582/MineSweeperTetris-Analysis-Extra-Assets>
 - Steam 游戏页面：
   - MineSweeper Tetris（app `2204230`）：<https://store.steampowered.com/app/2204230/>
   - MineSweeper Rush（app `3665840`）：<https://store.steampowered.com/app/3665840/>

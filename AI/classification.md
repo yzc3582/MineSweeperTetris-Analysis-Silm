@@ -57,7 +57,7 @@
 
 ### 后续可选（清理完成后）
 
-- 示例视频、Steam 商店图片等美术素材可放入第三仓库 Extra-Assets，素材从清理前的仓库状态（上游或主仓库历史）中扒出/恢复。
+- 已创建第三仓库 `yzc3582/MineSweeperTetris-Analysis-Extra-Assets`（<https://github.com/yzc3582/MineSweeperTetris-Analysis-Extra-Assets>），从清理前提交 `bb59da4a8450542745733694f903f09d1560711a` 恢复 `video/` 的 11 个媒体文件与 `storeimage/` 的 114 个商店图片（3 个视频 `.bat` 脚本仍保留在 `.trash/video/`）。
 
 ## 4. 关键依赖证据
 
