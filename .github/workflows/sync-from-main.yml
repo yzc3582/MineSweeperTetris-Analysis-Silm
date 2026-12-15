@@ -1,0 +1,52 @@
+name: Sync tree from MineSweeperTetris-Analysis
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 3 * * 1'   # 每周一 03:30 UTC，比主仓库晚 30 分钟
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Silm repo
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Mirror tree from main repo
+        env:
+          MAIN_REPO: https://github.com/yzc3582/MineSweeperTetris-Analysis.git
+          MAIN_BRANCH: main
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git fetch --no-tags "$MAIN_REPO" "$MAIN_BRANCH"
+          MAIN_SHA=$(git rev-parse FETCH_HEAD)
+          MAIN_TREE=$(git rev-parse FETCH_HEAD^{tree})
+          echo "Main commit: $MAIN_SHA"
+
+          # 用主仓库的树重置索引和工作区，但保留 Silm 自己的 HEAD 历史
+          git read-tree --reset -u "$MAIN_TREE"
+
+          # 保留 Silm 自己的 .github/（否则会把本 workflow 自己删掉）
+          rm -rf .github
+          git rm -r --cached .github --ignore-unmatch >/dev/null 2>&1 || true
+          if git cat-file -e HEAD:.github 2>/dev/null; then
+            git checkout HEAD -- .github
+          fi
+
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Tree already in sync; nothing to commit."
+            exit 0
+          fi
+
+          git commit -m "chore: sync tree from MineSweeperTetris-Analysis@${MAIN_SHA:0:12}"
+          git push origin main
